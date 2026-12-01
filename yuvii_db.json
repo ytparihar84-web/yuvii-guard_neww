@@ -1,0 +1,79 @@
+{
+  "chats": [
+    -1003919306904,
+    -1004470565413
+  ],
+  "users": [
+    8790453568,
+    8746944932,
+    8841656664,
+    9068466313,
+    8871442424,
+    9273855500,
+    9226898228,
+    8908827841,
+    7816156268,
+    8255290055,
+    7548289124,
+    9168590976,
+    8689797817,
+    8912918558,
+    5797972564,
+    8698321874,
+    8949302210,
+    9124809316,
+    8653492641,
+    8856223117,
+    8714062839,
+    7996602592,
+    7537269737,
+    8906183433,
+    8972173316,
+    7063784440,
+    8346331073,
+    9095566407,
+    8899293253,
+    8635131802,
+    6049305827,
+    8767389232
+  ],
+  "settings": {
+    "-1004470565413": {
+      "autodelete": false,
+      "delay": 60,
+      "antiedit": false,
+      "antilink": true,
+      "biolink": true,
+      "antiabuse": true,
+      "antiflood": true,
+      "welcome": true,
+      "cleanservice": true
+    },
+    "-1003919306904": {
+      "autodelete": false,
+      "delay": 60,
+      "antiedit": false,
+      "antilink": true,
+      "biolink": true,
+      "antiabuse": true,
+      "antiflood": true,
+      "welcome": true,
+      "cleanservice": true
+    }
+  },
+  "notes": {},
+  "filters": {},
+  "rules": {},
+  "warns": {},
+  "fsub": {},
+  "scores": {},
+  "couples": {},
+  "gbans": [],
+  "whispers": {
+    "82742": {
+      "to": "shivathakur28",
+      "from": 8746944932,
+      "msg": "or bata kya kr rha h"
+    }
+  }
+}
