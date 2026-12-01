@@ -18,10 +18,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install Exact Ubuntu Dependencies
+      - name: Install Dependencies & YT Bypass
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg tesseract-ocr
+          sudo apt-get update && sudo apt-get install -y ffmpeg tesseract-ocr unzip curl
+          curl -fsSL https://deno.land/install.sh | sh
+          echo "$HOME/.deno/bin" >> $GITHUB_PATH
           pip install -r requirements.txt
+          pip install -U "yt-dlp[default,curl-cffi]" aiohttp beautifulsoup4 dnspython python-whois
 
       - name: Start Yuvii Bot
         run: python3 main.py
