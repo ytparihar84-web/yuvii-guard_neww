@@ -1,0 +1,6 @@
+pyrogram
+tgcrypto
+pillow
+yt-dlp
+flask
+requests
